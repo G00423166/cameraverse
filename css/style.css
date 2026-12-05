@@ -1,0 +1,129 @@
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+}
+ 
+/* Navigation */
+ 
+header {
+    background: #111;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+ 
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+ 
+/* Hero section */
+ 
+.hero {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+ 
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+ 
+.hero p {
+    color: #ccc;
+    font-size: 17px;
+}
+ 
+/* Products */
+ 
+.products-section {
+    padding: 55px 8%;
+}
+ 
+.products-section h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+ 
+.camera-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+ 
+.camera-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+ 
+.camera-card h3 {
+    margin-bottom: 12px;
+}
+ 
+.camera-card p {
+    margin-bottom: 12px;
+    color: #666;
+}
+ 
+.price {
+    color: #111 !important;
+    font-size: 20px;
+    font-weight: bold;
+}
+ 
+.camera-card button {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ 
+.camera-card button:hover {
+    background: #444;
+}
+ 
+/* Footer */
+ 
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+ 
+/* Mobile layout */
+ 
+@media (max-width: 768px) {
+    .camera-grid {
+        grid-template-columns: 1fr;
+    }
+ 
+    .hero h1 {
+        font-size: 29px;
+    }
+}
+ 
+ 
